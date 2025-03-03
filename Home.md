@@ -13,7 +13,7 @@ Actors:
 * <ins>Customer</ins>  
 
 Preconditions:  
-* Card (Pin) not validated
+* Card (Pin) not unlocked
 
 Base case with steps:  
 1. Enter Pin code
@@ -79,7 +79,7 @@ Extensions:
     <td colspan="2">Checks the state of the ATM</td>
   </tr>
   <tr>
-    <td width="250px">Check available cash<br>Verify jamed cash</td>
+    <td width="250px">Check available cash<br>Check available paper<br>Verify jamed cash</td>
     <td width="250px">Card<br>Operation</td>
   </tr>
 </table>
@@ -92,7 +92,7 @@ Extensions:
     <td colspan="2">Identifies the account</td>
   </tr>
   <tr>
-    <td width="250px">Validate<br>Unlock</td>
+    <td width="250px">Validate the password<br>Unlock itself</td>
     <td width="250px"></td>
   </tr>
 </table>
@@ -105,7 +105,7 @@ Extensions:
     <td colspan="2">Interracts with the bank's infomations</td>
   </tr>
   <tr>
-    <td width="250px">Withdraw<br>Request balance</td>
+    <td width="250px">Withdraw cash<br>Request balance</td>
     <td width="250px">AccountInfo</td>
   </tr>
 </table>
