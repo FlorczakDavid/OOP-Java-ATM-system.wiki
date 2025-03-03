@@ -73,14 +73,14 @@ Extensions:
 ## CRC cards
 <table>
   <tr>
-    <th colspan="2">ATM State</th>
+    <th colspan="2">ATM</th>
   </tr>
   <tr>
-    <td colspan="2">Checks the state of the ATM</td>
+    <td colspan="2">The machine itself</td>
   </tr>
   <tr>
-    <td width="250px">Check available cash<br>Check available paper<br>Verify jamed cash</td>
-    <td width="250px">Card<br>Operation</td>
+    <td width="200px">- Check available cash<br>- Check available paper<br>- Verify jamed cash</td>
+    <td width="200px">- Card<br>- Operation<br>- EventManager</td>
   </tr>
 </table>
 
@@ -92,8 +92,8 @@ Extensions:
     <td colspan="2">Identifies the account</td>
   </tr>
   <tr>
-    <td width="250px">Validate the password<br>Unlock itself</td>
-    <td width="250px"></td>
+    <td width="200px">Validate the password<br>Unlock itself</td>
+    <td width="200px"></td>
   </tr>
 </table>
 
@@ -105,21 +105,34 @@ Extensions:
     <td colspan="2">Interracts with the bank's infomations</td>
   </tr>
   <tr>
-    <td width="250px">Withdraw cash<br>Request balance</td>
-    <td width="250px">AccountInfo</td>
+    <td width="200px">- Validate and Withdraw cash<br>- Request balance</td>
+    <td width="200px">- BankData</td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <th colspan="2">AccountInfo</th>
+    <th colspan="2">EventManager</th>
+  </tr>
+  <tr>
+    <td colspan="2">Manages communication with the Bank's data</td>
+  </tr>
+  <tr>
+    <td width="200px">- Sends updates to the Bank</td>
+    <td width="200px">- BankData</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th colspan="2">BankData</th>
   </tr>
   <tr>
     <td colspan="2">Provides answers from the bank</td>
   </tr>
   <tr>
-    <td width="250px">Verify balance<br>Get account informations</td>
-    <td width="250px"></td>
+    <td width="200px">- Verify balance<br>- Get account informations</td>
+    <td width="200px"></td>
   </tr>
 </table>
 
