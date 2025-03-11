@@ -165,4 +165,5 @@ Extensions:
 ## UML class diagram
 ![Screenshot 2025-03-11 at 17 03 36](https://github.com/user-attachments/assets/b037a86e-9e21-4245-99da-94eabd7d7ed5)
 
+> open image in new tab for better quality
 
