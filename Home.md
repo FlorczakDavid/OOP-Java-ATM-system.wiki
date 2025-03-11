@@ -80,6 +80,19 @@ Extensions:
   </tr>
   <tr>
     <td width="200px">- Check available cash<br>- Check available paper<br>- Verify jamed cash</td>
+    <td width="200px">- ATMService</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th colspan="2">ATMService</th>
+  </tr>
+  <tr>
+    <td colspan="2">The services provided by the ATM</td>
+  </tr>
+  <tr>
+    <td width="200px">- Run the atm software</td>
     <td width="200px">- Card<br>- Operation</td>
   </tr>
 </table>
@@ -102,11 +115,11 @@ Extensions:
     <th colspan="2">Operation</th>
   </tr>
   <tr>
-    <td colspan="2">Interracts with the bank's infomations</td>
+    <td colspan="2">Performs the ATM's operations</td>
   </tr>
   <tr>
     <td width="200px">- Validate and Withdraw cash<br>- Request balance</td>
-    <td width="200px">- BankData<br>- EventManager</td>
+    <td width="200px">- BankData<br>- EventManager<br>- Card<br>- BankEvent</td>
   </tr>
 </table>
 
@@ -115,10 +128,23 @@ Extensions:
     <th colspan="2">EventManager</th>
   </tr>
   <tr>
-    <td colspan="2">Manages communication with the Bank's data</td>
+    <td colspan="2">Manages the ATM's Event</td>
   </tr>
   <tr>
     <td width="200px">- Sends updates to the Bank</td>
+    <td width="200px">- BankEvent</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th colspan="2">BankEvent</th>
+  </tr>
+  <tr>
+    <td colspan="2">Holds the informations to communicate to the Bank</td>
+  </tr>
+  <tr>
+    <td width="200px"></td>
     <td width="200px"></td>
   </tr>
 </table>
@@ -137,5 +163,6 @@ Extensions:
 </table>
 
 ## UML class diagram
+![Screenshot 2025-03-11 at 17 03 36](https://github.com/user-attachments/assets/b037a86e-9e21-4245-99da-94eabd7d7ed5)
 
 
